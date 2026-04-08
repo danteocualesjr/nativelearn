@@ -12,6 +12,7 @@ import AppKit
 import Foundation
 
 enum AITool: String, CaseIterable {
+    
     case cursor = "Cursor"
     case vscode = "VS Code"
     case claudeCode = "Claude Code"
